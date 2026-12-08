@@ -1,0 +1,14 @@
+PASS | S1-S4: lợi nhuận cơ sở
+PASS | S1-S4: số đơn cơ sở
+PASS | 10 triệu / 170
+PASS | 4,5 triệu / 170
+PASS | 10 triệu / 200
+PASS | Sát ngưỡng S2
+PASS | Thiếu 1 đồng
+PASS | Không ngân sách
+PASS | Không ngân sách và không mục tiêu
+PASS | S4 không trùng đơn
+PASS | Xác suất 0
+PASS | Phí tăng không tăng lợi nhuận
+PASS | Hoàn trả tăng không tăng lợi nhuận
+13/13 đạt

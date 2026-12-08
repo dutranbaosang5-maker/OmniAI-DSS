@@ -1,0 +1,28 @@
+﻿,mean_abs_SHAP
+num__seconds_since_last_event_30s,1.2159027
+num__n_view_promotion_30s,0.48815092
+num__n_unique_event_types_30s,0.4610158
+num__n_events_30s,0.30582532
+num__n_view_item_30s,0.27906197
+num__n_page_view_30s,0.17004621
+num__n_scroll_30s,0.14810777
+cat__traffic_source_(data deleted),0.03803974
+cat__traffic_source_google,0.037554
+cat__traffic_source_shop.googlemerchandisestore.com,0.031099774
+cat__traffic_medium_organic,0.024811717
+num__n_add_to_cart_30s,0.023334129
+cat__traffic_source_<Other>,0.02127557
+cat__device_category_desktop,0.021078516
+cat__traffic_medium_(data deleted),0.016870527
+cat__traffic_medium_<Other>,0.012444962
+cat__device_category_mobile,0.01237265
+cat__traffic_medium_cpc,0.012076096
+cat__traffic_medium_referral,0.011433988
+cat__device_category_tablet,0.008960864
+num__n_begin_checkout_30s,0.008571646
+cat__traffic_source_(direct),0.008468192
+num__n_search_30s,0.0052226447
+cat__traffic_medium_(none),0.0027923873
+num__n_add_shipping_info_30s,0.0008472085
+num__n_add_payment_info_30s,4.916956e-05
+num__n_remove_from_cart_30s,0.0
